@@ -1,0 +1,39 @@
+Pending Due: HDFC Bank Credit Card {#var#} final amount is left. Due Amount: Rs.{#var#} Secure pay: {#var#} Ignore if paid.
+
+A payment is pending on your HDFC Bank Credit Card {#var#}. Due Amount: Rs.{#var#} Tap secure pay: {#var#} Ignore if paid.
+
+Statement Alert: Keep HDFC Bank Credit Card {#var#} fully settled. Due Amount: Rs.{#var#} pending. Pay: {#var#} Ignore if paid.
+
+Due Amount Rs.{#var#} on HDFC Bank Credit Card {#var#} is ready for secure payment. Clear now: {#var#} Ignore if paid.
+
+Account Reminder: HDFC Bank Credit Card {#var#} Due Amount: Rs.{#var#} remains. Keep it settled here: {#var#} Ignore if paid.
+
+Keep your statement fully clean today. HDFC Bank Credit Card {#var#} Due Amount: Rs.{#var#} Pay now: {#var#} Ignore if paid.
+
+Reminder: A payment is pending on your HDFC Bank Credit Card {#var#}. Due Amount: Rs.{#var#} Pay now: {#var#} Ignore if paid.
+
+Stop reminders by clearing the due on HDFC Bank Credit Card {#var#}. Due Amount: Rs.{#var#} Pay now: {#var#} Ignore if paid.
+
+Pending Amount: Your HDFC Bank Credit Card {#var#} has an unpaid balance pending. Due Amount: Rs.{#var#} Pay now: {#var#} Ignore if paid.
+
+Due Amount Rs.{#var#} is pending on HDFC Bank Credit Card {#var#}. Pay in one quick secure step: {#var#} Ignore if paid.
+
+Reminder: HDFC Bank Credit Card {#var#} final due pending. Due Amount: Rs.{#var#} Fast secure pay: {#var#} Ignore if paid.
+
+Your HDFC Bank Credit Card {#var#} has an unpaid balance. Due Amount: Rs.{#var#} Pay now: {#var#} Ignore if paid.
+
+Due Details: HDFC Bank Credit Card {#var#} shows Due Amount: Rs.{#var#} pending. Pay securely now: {#var#} Ignore if paid.
+
+Just one quick step clears Due Amount: Rs.{#var#} on HDFC Bank Credit Card {#var#}. Pay fast now: {#var#} Ignore if paid.
+
+Quick Pay: HDFC Bank Credit Card {#var#} pending due is easy to clear. Due Amount: Rs.{#var#} Secure tap: {#var#} Ignore if paid.
+
+Your HDFC Bank Credit Card {#var#} due can be cleared in seconds. Due Amount: Rs.{#var#} Fast secure link: {#var#} Ignore if paid.
+
+Due Reminder: HDFC Bank Credit Card {#var#} Due Amount: Rs.{#var#} is pending. Settle securely: {#var#} Ignore if paid.
+
+A payment is pending on HDFC Bank Credit Card {#var#}. Due Amount: Rs.{#var#} Clear now in seconds: {#var#} Ignore if paid.
+
+Easy Win: HDFC Bank Credit Card {#var#} Due Amount: Rs.{#var#} can be cleared in seconds. Pay here: {#var#} Ignore if paid.
+
+Action Needed: Finish HDFC Bank Credit Card {#var#} Due Amount: Rs.{#var#} with one fast secure payment: {#var#} Ignore if paid.
